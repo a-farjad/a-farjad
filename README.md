@@ -1,5 +1,5 @@
-# Hi, I'm Farjad 👋
+# Hi, I'm Ali 👋
 
-Welcome to my GitHub profile! Here you'll find projects and experiments I'm working on, along with things I'm learning along the way.
+I'm building [QArtelier](https://qartelier.app), a calm, private QR studio for designing, exporting, and scanning QR codes in your browser.
 
-Take a look around, and feel free to connect with me here on GitHub.
+[Try QArtelier](https://qartelier.app) · [View the source](https://github.com/a-farjad/qartelier) · [LinkedIn](https://www.linkedin.com/in/ali-farjad365)
